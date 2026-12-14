@@ -5933,6 +5933,12 @@
             "feed_url": "https://meapp.health/engineering/feed.xml"
           },
           {
+            "title": "MerPlant Blog",
+            "author": "Uday Alawa",
+            "site_url": "https://merplant.xyz/blog/",
+            "feed_url": "https://merplant.xyz/feed.xml"
+          },
+          {
             "title": "Monstarlab Engineering Blog",
             "author": "Monstarlab",
             "site_url": "https://engineering.monstar-lab.com/en/",
